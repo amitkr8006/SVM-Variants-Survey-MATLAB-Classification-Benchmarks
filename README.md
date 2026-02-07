@@ -1,0 +1,2 @@
+# SVM-Variants-Survey-MATLAB-Classification-Benchmarks
+MSc project surveying SVM theory and variants (FSVM, Twin-SVM, Distributed SVM, LS-SVM) and validating SVM via MATLAB experiments. Implemented kernelized soft-margin SVM with QP solving and 10-fold CV over C and σ (2^-5..2^20). Benchmarked UCI datasets with accuracies: Diabetes 95.22%, WDBC 95.92%, Breast-cancer 82.43%, Australian Credit 77.03%. 
